@@ -1,0 +1,37 @@
+[
+  {
+    "palkhi_name": "Sant Dnyaneshwar Maharaj Palkhi",
+    "schedule": [
+      {"date": "2026-06-08", "checkpoint": "Alandi", "halt_type": "Start"},
+      {"date": "2026-06-09", "checkpoint": "Pune City", "halt_type": "Night Halt"},
+      {"date": "2026-06-11", "checkpoint": "Saswad", "halt_type": "Night Halt"},
+      {"date": "2026-06-13", "checkpoint": "Jejuri", "halt_type": "Night Halt"},
+      {"date": "2026-06-14", "checkpoint": "Lonand", "halt_type": "Night Halt"},
+      {"date": "2026-06-16", "checkpoint": "Phaltan", "halt_type": "Night Halt"},
+      {"date": "2026-06-18", "checkpoint": "Natepute", "halt_type": "Night Halt"},
+      {"date": "2026-06-19", "checkpoint": "Malshiras", "halt_type": "Night Halt"},
+      {"date": "2026-06-20", "checkpoint": "Velapur", "halt_type": "Night Halt"},
+      {"date": "2026-06-21", "checkpoint": "Bhandishegaon", "halt_type": "Night Halt"},
+      {"date": "2026-06-22", "checkpoint": "Wakhri", "halt_type": "Night Halt"},
+      {"date": "2026-06-23", "checkpoint": "Pandharpur", "halt_type": "Destination"}
+    ]
+  },
+  {
+    "palkhi_name": "Sant Tukaram Maharaj Palkhi",
+    "schedule": [
+      {"date": "2026-06-06", "checkpoint": "Dehu", "halt_type": "Start"},
+      {"date": "2026-06-08", "checkpoint": "Pune City", "halt_type": "Night Halt"},
+      {"date": "2026-06-10", "checkpoint": "Loni Kalbhor", "halt_type": "Night Halt"},
+      {"date": "2026-06-12", "checkpoint": "Yavat", "halt_type": "Night Halt"},
+      {"date": "2026-06-13", "checkpoint": "Varvand", "halt_type": "Night Halt"},
+      {"date": "2026-06-14", "checkpoint": "Undawadi", "halt_type": "Night Halt"},
+      {"date": "2026-06-15", "checkpoint": "Baramati", "halt_type": "Night Halt"},
+      {"date": "2026-06-17", "checkpoint": "Sansar", "halt_type": "Night Halt"},
+      {"date": "2026-06-19", "checkpoint": "Anthurne", "halt_type": "Night Halt"},
+      {"date": "2026-06-20", "checkpoint": "Nimgaon Ketki", "halt_type": "Night Halt"},
+      {"date": "2026-06-21", "checkpoint": "Tirhe", "halt_type": "Night Halt"},
+      {"date": "2026-06-22", "checkpoint": "Wakhri", "halt_type": "Night Halt"},
+      {"date": "2026-06-23", "checkpoint": "Pandharpur", "halt_type": "Destination"}
+    ]
+  }
+]

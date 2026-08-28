@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Route Diversion Warning",
+    "message": "PMC Update: Traffic diverted near Dive Ghat due to heavy pilgrim procession. Use alternate Saswad bypass.",
+    "severity": "warning",
+    "location": "Dive Ghat / Saswad Road",
+    "updated_at": "2026-07-10T14:30:00",
+    "active": true
+  },
+  {
+    "id": 2,
+    "title": "Heavy Crowd Advisory",
+    "message": "Extreme crowding reported at Hadapsar Palkhi Stop. Medical teams and water tankers deployed.",
+    "severity": "info",
+    "location": "Hadapsar Main Chowk",
+    "updated_at": "2026-07-10T15:10:00",
+    "active": true
+  },
+  {
+    "id": 3,
+    "title": "Weather & Heat Advisory",
+    "message": "High humidity expected along Hadapsar-Saswad stretch. Free electrolyte & water stations available every 500m.",
+    "severity": "info",
+    "location": "Route-wide",
+    "updated_at": "2026-07-10T12:00:00",
+    "active": true
+  }
+]

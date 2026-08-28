@@ -1,0 +1,5 @@
+[
+  {"name": "Hadapsar PMC Mobile Toilet block", "type": "Toilet", "lat": 18.507, "lng": 73.924, "landmark": "Halt Ground South Segment", "status": "Active", "opening_time": "24/7", "closing_time": "24/7"},
+  {"name": "Saswad Public Sanitation Block", "type": "Toilet", "lat": 18.346, "lng": 74.032, "landmark": "Behind Saswad Bus Stand", "status": "Active", "opening_time": "24/7", "closing_time": "24/7"},
+  {"name": "Jejuri Hill Base Sanitation Camp", "type": "Toilet", "lat": 18.279, "lng": 74.163, "landmark": "Jejuri Mela Ground Parking", "status": "Active", "opening_time": "24/7", "closing_time": "24/7"}
+]

@@ -1,0 +1,14 @@
+[
+  {"name": "Alandi Temple Start", "sequence_order": 1, "lat": 18.676, "lng": 73.898, "distance_from_start": 0.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Pune City (Halt)", "sequence_order": 2, "lat": 18.520, "lng": 73.856, "distance_from_start": 22.0, "halt_duration_hours": 48.0, "is_major_halt": true},
+  {"name": "Saswad Segment stop", "sequence_order": 3, "lat": 18.344, "lng": 74.030, "distance_from_start": 54.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Jejuri Temple Halt", "sequence_order": 4, "lat": 18.277, "lng": 74.161, "distance_from_start": 71.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Lonand Halt Base", "sequence_order": 5, "lat": 18.043, "lng": 74.193, "distance_from_start": 93.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Phaltan Rest Halt", "sequence_order": 6, "lat": 17.985, "lng": 74.437, "distance_from_start": 125.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Natepute Halt Area", "sequence_order": 7, "lat": 17.893, "lng": 74.770, "distance_from_start": 162.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Malshiras Halt Camp", "sequence_order": 8, "lat": 17.876, "lng": 74.903, "distance_from_start": 174.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Velapur Halt Spot", "sequence_order": 9, "lat": 17.785, "lng": 75.050, "distance_from_start": 192.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Bhandishegaon Halt Rest", "sequence_order": 10, "lat": 17.732, "lng": 75.202, "distance_from_start": 209.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Wakhri Halt Ground", "sequence_order": 11, "lat": 17.698, "lng": 75.285, "distance_from_start": 218.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Pandharpur Destination Temple", "sequence_order": 12, "lat": 17.677, "lng": 75.334, "distance_from_start": 224.0, "halt_duration_hours": 24.0, "is_major_halt": true}
+]

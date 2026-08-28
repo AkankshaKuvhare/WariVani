@@ -1,0 +1,35 @@
+[
+  {
+    "name": "PMC Hadapsar Wari Main Helpdesk",
+    "type": "HelpCenter",
+    "lat": 18.508,
+    "lng": 73.925,
+    "landmark": "Main Entrance Halt Ground",
+    "status": "Active",
+    "opening_time": "08:00",
+    "closing_time": "20:00",
+    "contact_number": "1800-233-4567"
+  },
+  {
+    "name": "Saswad Police & Help Coordination Center",
+    "type": "HelpCenter",
+    "lat": 18.344,
+    "lng": 74.030,
+    "landmark": "Saswad City Police Station Front",
+    "status": "Active",
+    "opening_time": "24/7",
+    "closing_time": "24/7",
+    "contact_number": "020-26123456"
+  },
+  {
+    "name": "Jejuri Pilgrim Support Center",
+    "type": "HelpCenter",
+    "lat": 18.277,
+    "lng": 74.161,
+    "landmark": "Temple Trust Office Gate",
+    "status": "Active",
+    "opening_time": "08:00",
+    "closing_time": "22:00",
+    "contact_number": "02115-252244"
+  }
+]

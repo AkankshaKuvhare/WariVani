@@ -1,0 +1,15 @@
+[
+  {"name": "Dehu Temple Start", "sequence_order": 1, "lat": 18.718, "lng": 73.769, "distance_from_start": 0.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Pune City (Halt)", "sequence_order": 2, "lat": 18.520, "lng": 73.856, "distance_from_start": 26.0, "halt_duration_hours": 48.0, "is_major_halt": true},
+  {"name": "Loni Kalbhor Halt Spot", "sequence_order": 3, "lat": 18.483, "lng": 73.993, "distance_from_start": 43.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Yavat Checkpoint Ground", "sequence_order": 4, "lat": 18.468, "lng": 74.275, "distance_from_start": 72.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Varvand Rest Halt", "sequence_order": 5, "lat": 18.423, "lng": 74.398, "distance_from_start": 86.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Undawadi Rest Camp", "sequence_order": 6, "lat": 18.293, "lng": 74.520, "distance_from_start": 105.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Baramati Rest Halt", "sequence_order": 7, "lat": 18.156, "lng": 74.580, "distance_from_start": 122.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Sansar Checkpoint Rest", "sequence_order": 8, "lat": 18.066, "lng": 74.685, "distance_from_start": 136.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Anthurne Rest Halt", "sequence_order": 9, "lat": 17.986, "lng": 74.795, "distance_from_start": 149.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Nimgaon Ketki Ground", "sequence_order": 10, "lat": 17.930, "lng": 74.920, "distance_from_start": 164.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Tirhe Checkpoint Ground", "sequence_order": 11, "lat": 17.755, "lng": 75.143, "distance_from_start": 194.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Wakhri Halt Ground", "sequence_order": 12, "lat": 17.698, "lng": 75.285, "distance_from_start": 210.0, "halt_duration_hours": 24.0, "is_major_halt": true},
+  {"name": "Pandharpur Destination Temple", "sequence_order": 13, "lat": 17.677, "lng": 75.334, "distance_from_start": 216.0, "halt_duration_hours": 24.0, "is_major_halt": true}
+]

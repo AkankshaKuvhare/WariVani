@@ -1,0 +1,5 @@
+[
+  {"name": "Hadapsar Wari Clean Water Tank 1", "type": "WaterPoint", "lat": 18.510, "lng": 73.928, "landmark": "Hadapsar Sector 3 Market", "status": "Active", "opening_time": "24/7", "closing_time": "24/7"},
+  {"name": "Saswad PMC Drinking Water Station", "type": "WaterPoint", "lat": 18.343, "lng": 74.029, "landmark": "Opposite Saswad Tahsil Office", "status": "Active", "opening_time": "05:00", "closing_time": "23:00"},
+  {"name": "Jejuri Maharaj Water Distribution Point", "type": "WaterPoint", "lat": 18.276, "lng": 74.160, "landmark": "Jejuri Market Main Gate", "status": "Active", "opening_time": "24/7", "closing_time": "24/7"}
+]

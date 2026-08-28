@@ -1,0 +1,54 @@
+[
+  {
+    "name": "PMC Hadapsar Mobile Clinic 1",
+    "type": "MedicalCamp",
+    "lat": 18.509,
+    "lng": 73.926,
+    "landmark": "Near Hadapsar Palkhi Halt Ground",
+    "status": "Active",
+    "opening_time": "06:00",
+    "closing_time": "22:00",
+    "beds_available": 15,
+    "doctors_on_duty": 4,
+    "contact_number": "+91 98220 12345"
+  },
+  {
+    "name": "Saswad Rural Trauma Substation",
+    "type": "MedicalCamp",
+    "lat": 18.345,
+    "lng": 74.031,
+    "landmark": "Adjacent to Saswad Bus Depot",
+    "status": "Active",
+    "opening_time": "24/7",
+    "closing_time": "24/7",
+    "beds_available": 25,
+    "doctors_on_duty": 6,
+    "contact_number": "+91 98220 67890"
+  },
+  {
+    "name": "Jejuri Pilgrim Transit First Aid Center",
+    "type": "MedicalCamp",
+    "lat": 18.278,
+    "lng": 74.162,
+    "landmark": "Base of Jejuri Hill Steps",
+    "status": "Busy",
+    "opening_time": "08:00",
+    "closing_time": "20:00",
+    "beds_available": 8,
+    "doctors_on_duty": 2,
+    "contact_number": "+91 98220 11223"
+  },
+  {
+    "name": "Lonand Nodal Emergency Medical tent",
+    "type": "MedicalCamp",
+    "lat": 18.044,
+    "lng": 74.194,
+    "landmark": "Lonand Railway Station Ground",
+    "status": "Active",
+    "opening_time": "24/7",
+    "closing_time": "24/7",
+    "beds_available": 30,
+    "doctors_on_duty": 8,
+    "contact_number": "+91 98220 44556"
+  }
+]

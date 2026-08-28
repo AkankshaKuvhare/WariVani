@@ -1,0 +1,6 @@
+[
+  {"name": "District Control Room (Pune)", "designation": "Central Nodal Command", "phone_number": "02026123456", "location_name": "Pune City", "category": "Administrative"},
+  {"name": "District Health Officer (DHO)", "designation": "Nodal Medical Officer", "phone_number": "02026130635", "location_name": "Pune District", "category": "Medical"},
+  {"name": "Rural Police Control Room", "designation": "Wari Security Incharge", "phone_number": "02025657171", "location_name": "Pune Rural", "category": "Police"},
+  {"name": "Wari Pilgrim Helpline (Toll Free)", "designation": "Helpdesk Center Helpline", "phone_number": "1905", "location_name": "Wari Path route", "category": "Helpline"}
+]

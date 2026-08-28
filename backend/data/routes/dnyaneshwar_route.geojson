@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "name": "Sant Dnyaneshwar Maharaj Palkhi Route",
+    "origin": "Alandi",
+    "destination": "Pandharpur"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [73.898, 18.676],
+      [73.856, 18.520],
+      [74.030, 18.344],
+      [74.161, 18.277],
+      [74.193, 18.043],
+      [74.437, 17.985],
+      [74.770, 17.893],
+      [74.903, 17.876],
+      [75.050, 17.785],
+      [75.202, 17.732],
+      [75.285, 17.698],
+      [75.334, 17.677]
+    ]
+  }
+}
